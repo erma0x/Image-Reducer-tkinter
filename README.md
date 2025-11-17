@@ -1,6 +1,6 @@
 # ImageReducer
 
-<img src="./documentation/logo.png" width="300">
+<img src="./icon.png" width="300">
 
 ## Description
 
@@ -142,5 +142,6 @@ Contributions are welcome! Feel free to submit issues or pull requests.
 Created for web optimization and image processing tasks.
 
 ---
+
 
 **Note**: Always keep backups of your original images before processing, as the compression is irreversible.
